@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+spacy
+pandas
+numpy
+scikit-learn
+plotly
